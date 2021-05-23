@@ -6,7 +6,7 @@ Existem quatro classes neste projeto: JsonElements, GUI, Actions e Injector.
  **Exemplo: "** val name = JsonValue("Nome", convertTo("Tiago")) **"**. 
 Adicionalmente, ainda se encontram presentes duas funções baseadas no padrão de desenho Visitor que, uma devolve todas as strings num determinado Json e outra que procura um objecto conforme os parametros de entrada.
 
-2. **GUI**: é disponibilizada uma interface gráfica que contem informação sobre a árvore que é criada com base numa estrutura visitor de json, dá display de toda a data dentro de cada nó da árvoree possui ainda um mecanismo de pesquisa através de um text field.
+2. **GUI**: é disponibilizada uma interface gráfica que contem informação sobre a árvore que é criada com base numa estrutura visitor de json, dá display de toda a data dentro de cada nó da árvore e possui ainda um mecanismo de pesquisa através de um text field.
 
 3. **Injector**: classe que tem como função fazer com que os plugins sejam implementados na interface gráfica através de um ficheiro extra que contem a informação sobre que plugins mostrar.
 
