@@ -13,7 +13,7 @@ Adicionalmente, ainda se encontram presentes duas funções baseadas no padrão 
 4. **Actions**: contém todo o codigo dos plugins e estes estão distribuídos da seguinte maneira:
 
 * DefaultView - Mostra interface inicial sem qualquer plugin de imagem;
-* ImageView - Melhora a interface esteticamente adicionando imagens a cada nó dependendo do que cada um representa, modifica o titulo de cada nó conforme o seu conteudo e ainda exclui todos os nós considerados como booleanos;
+* ImageView - Melhora a interface esteticamente adicionando imagens a cada nó dependendo do que cada um representa, modifica o titulo de cada nó conforme o seu conteúdo e ainda exclui todos os nós considerados como booleanos(algo que pode ser mudado apenas alterando o tipo de objecto que quer excluir da apresentação da árvore);
 * EditProp - Permite editar o nome de um determinado nó do Json;
 * WriteToFile - Escreve a informação selecionada na árvore para um ficheiro de texto;
 * ValidateNames - Verifica se todos os nós têm nome. Caso encontre algum nulo ou definido como "" retornará que é inválido.
